@@ -1,0 +1,8 @@
+{
+  "name": "Remix PAK SUNRISE Agri Chemical",
+  "description": "Official business website of PAK SUNRISE Agri Chemical — Healthy Crops | Prosperous Farmers. Supporting farmers and promoting healthy crop production in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
